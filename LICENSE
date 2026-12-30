@@ -1,0 +1,37 @@
+Multiverse
+Copyright (c) 2026 pnhbrv. Tous droits réservés.
+
+CE QUI EST PERMIS
+- Télécharger le programme officiel (Multiverse.exe) depuis les « Releases » de
+  github.com/pnhbrv/Multiverse, l'installer et s'en servir gratuitement, pour soi.
+- Donner à quelqu'un le lien de cette page.
+
+CE QUI EST INTERDIT SANS L'ACCORD ÉCRIT DE L'AUTEUR
+- Copier, modifier, publier, vendre ou redistribuer le programme, son code, ses
+  images ou son serveur, en entier ou en partie, gratuitement ou non.
+- Reprendre ce code dans un autre projet, ou le présenter comme le sien.
+- Publier une version modifiée, renommée ou recompilée.
+- Retirer ou contourner la signature qui protège le programme, sauf dans les cas
+  où la loi le permet malgré cette licence.
+- Utiliser le nom « Multiverse » ou son logo pour faire croire à un lien avec
+  l'auteur.
+
+Voir ce projet sur GitHub ne donne aucun autre droit que ceux écrits ici et dans
+les conditions d'utilisation de GitHub.
+
+COMPOSANTS D'AUTRES AUTEURS
+Dear ImGui, Inter, Unbounded et Font Awesome gardent leur propre licence. Rien
+ici ne limite les droits qu'elles donnent.
+
+GARANTIE
+Le programme est fourni tel quel, sans garantie. Dans les limites de la loi,
+l'auteur n'est pas responsable des dommages liés à son utilisation.
+
+--------------------------------------------------------------------------------
+English summary (the French text above prevails)
+
+Copyright (c) 2026 pnhbrv. All rights reserved. You may download the official
+Multiverse.exe from this project's Releases and use it for yourself, free of
+charge. You may not copy, modify, redistribute, sell, rebrand or reuse the
+program, its source code or its artwork without the author's written permission.
+Third-party components keep their own licenses. Provided "as is", no warranty.
