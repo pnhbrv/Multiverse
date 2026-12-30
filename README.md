@@ -1,8 +1,8 @@
 # Multiverse
 
-[![Aperçu animé de Multiverse](multiverse-apercu.webp)](https://github.com/pnhbrv/Multiverse/blob/main/multiverse-video.mp4)
+[![Aperçu animé de Multiverse](multiverse-apercu.webp)](https://github.com/pnhbrv/Multiverse/raw/main/multiverse-video.mp4)
 
-**[▶ Voir la vidéo avec le son](https://github.com/pnhbrv/Multiverse/blob/main/multiverse-video.mp4)** · **[Télécharger Multiverse](https://github.com/pnhbrv/Multiverse/releases/latest)**
+**[Télécharger la vidéo avec le son](https://github.com/pnhbrv/Multiverse/raw/main/multiverse-video.mp4)** · **[Télécharger Multiverse](https://github.com/pnhbrv/Multiverse/releases/latest)**
 
 Lanceur de jeux pour Windows. Il réunit les jeux Steam, Epic, Riot, Rockstar et Ankama, les applis Android de MuMu Player, les jeux d'émulateurs, les jeux posés sur les disques et ceux ajoutés à la main, avec tes applis de musique et de vidéo, règle leurs graphismes avant le lancement, suit leurs mises à jour et affiche un statut Discord. Avec un compte Multiverse (facultatif), tu ajoutes tes amis et tu vois à quoi ils jouent.
 
