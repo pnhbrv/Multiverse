@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/abf53d94-b227-49c8-837a-1cb0d8fedeb3
 
 Lanceur de jeux pour Windows. Il réunit les jeux Steam, Epic, Riot, Rockstar et Ankama, les applis Android de MuMu Player, les jeux d'émulateurs, les jeux posés sur les disques et ceux ajoutés à la main, avec tes applis de musique et de vidéo, règle leurs graphismes avant le lancement, suit leurs mises à jour et affiche un statut Discord. Avec un compte Multiverse (facultatif), tu ajoutes tes amis et tu vois à quoi ils jouent.
 
-Version 1.6. Développé et essayé sur Windows 11 (Windows 10 non essayé). L'interface est en français. Le programme s'appelait « Ultimate Launcher ».
+Version 1.6.1. Développé et essayé sur Windows 11 (Windows 10 non essayé). L'interface est en français. Le programme s'appelait « Ultimate Launcher ».
 
 ## Sommaire
 
@@ -167,7 +167,7 @@ Il y a 12 catégories au plus. En supprimer une ne supprime aucun fichier : ses 
    - Wallpaper Engine en pause ;
    - fermeture des applications que tu as cochées, par une demande normale de fermeture, jamais forcée.
 3. **Lancement** : par Steam, Epic, le client Riot, Rockstar, Ankama, MuMu, l'émulateur ou directement. Pour Riot, Multiverse reprend la commande du raccourci officiel du jeu.
-4. **Attente** du jeu : 240 secondes, 15 minutes pour Riot, Rockstar et Ankama, 30 minutes s'il se met d'abord à jour. Un client peut oublier une demande quand il vient de s'ouvrir : elle est refaite après 25 et 75 secondes, et un message dit de regarder sa fenêtre. Si le pilote de Vanguard est installé mais arrêté, un message conseille de redémarrer. Le bouton « annuler » arrête l'attente, sans fermer le jeu.
+4. **Attente** du jeu : 240 secondes, 15 minutes pour Epic, Riot, Rockstar et Ankama, 30 minutes s'il se met d'abord à jour. Un client peut oublier une demande quand il vient de s'ouvrir : elle est refaite après 25 et 75 secondes, et un message dit de regarder sa fenêtre. Si le pilote de Vanguard est installé mais arrêté, un message conseille de redémarrer. Le bouton « annuler » arrête l'attente, sans fermer le jeu.
 5. **Pendant la partie** : priorité « supérieure à la normale » au jeu, mesure des images par seconde, fenêtre rangée et mémoire libérée.
 6. **Fin** (processus absent depuis 4 secondes) : tout ce qui concerne le PC est remis comme avant, le temps et les images par seconde sont enregistrés.
 
