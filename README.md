@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/abf53d94-b227-49c8-837a-1cb0d8fedeb3
 
 Lanceur de jeux pour Windows. Il réunit les jeux Steam, Epic, Riot, Rockstar et Ankama, les applis Android de MuMu Player, les jeux d'émulateurs, les jeux posés sur les disques et ceux ajoutés à la main, avec tes applis de musique et de vidéo, règle leurs graphismes avant le lancement, suit leurs mises à jour et affiche un statut Discord. Avec un compte Multiverse (facultatif), tu ajoutes tes amis et tu vois à quoi ils jouent.
 
-Version 1.6.1. Développé et essayé sur Windows 11 (Windows 10 non essayé). L'interface est en français. Le programme s'appelait « Ultimate Launcher ».
+Version 1.7. Développé et essayé sur Windows 11 (Windows 10 non essayé). L'interface est en français. Le programme s'appelait « Ultimate Launcher ».
 
 ## Sommaire
 
@@ -76,6 +76,14 @@ La barre de gauche liste les launchers, les consoles, **musique**, **watchers** 
 | Clic droit sur cette icône | ouvrir, jouer à un favori, île, quitter |
 
 La fenêtre fait 1180 × 745 points au départ, 980 × 640 au minimum.
+
+### L'introduction
+
+À chaque ouverture, cinq secondes de film avant l'appli : un univers tourne, se resserre en un point, explose, et le logo sort de la lumière. Sa dernière image fond dans l'appli.
+
+- Un clic dans la fenêtre la passe (tout en haut, il sert à la déplacer). Aucune touche n'est prise.
+- Elle ne joue pas au démarrage caché, ni au retour d'une partie, ni avec « animations réduites ».
+- Les jeux sont cherchés pendant ce temps, et les messages d'ouverture attendent la fin pour s'afficher.
 
 ## Jeux reconnus
 
@@ -378,6 +386,7 @@ Le dossier `data` contient des chemins et des habitudes de jeu : **ne le publie 
 - L'ouverture automatique du vrai Discord quand il est fermé (la commande est celle que Discord inscrit pour démarrer avec Windows).
 - Les commandes de lancement des émulateurs, une par une.
 - « Démarrer avec Windows », la mise en retrait des applications et la pause de Wallpaper Engine.
+- L'introduction sur une petite carte graphique.
 - Windows 10 et les autres configurations matérielles.
 
 ## Licences
